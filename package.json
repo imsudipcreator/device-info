@@ -1,6 +1,6 @@
 {
   "name": "@imsudip/device-info",
-  "version": "0.0.1",
+  "version": "0.0.5",
   "description": "A lightweight utility library to fetch device, browser, OS, GPU, battery, network, and screen information for modern web and React applications.",
   "keywords": [
     "device",
